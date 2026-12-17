@@ -1,30 +1,165 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-font-family-base: 'Inter', -apple-system, system-ui, sans-serif;
+  --ifm-font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  
+  --ifm-color-primary: #da291c;
+  --ifm-color-primary-dark: #b01e0a;
+  --ifm-color-primary-darker: #9d2211;
+  --ifm-color-primary-darkest: #7e160a;
+  --ifm-color-primary-light: #e04b3f;
+  --ifm-color-primary-lighter: #e66b60;
+  --ifm-color-primary-lightest: #f09f98;
+  
+  --ifm-background-color: #ffffff;
+  --ifm-background-double-hover-color: #f7f7f7;
+  
+  /* Spacing Tokens */
+  --ferrari-spacing-xxxs: 4px;
+  --ferrari-spacing-xxs: 8px;
+  --ferrari-spacing-xs: 16px;
+  --ferrari-spacing-sm: 24px;
+  --ferrari-spacing-md: 32px;
+  --ferrari-spacing-lg: 48px;
+  --ferrari-spacing-xl: 64px;
+  --ferrari-spacing-xxl: 96px;
+  --ferrari-spacing-super: 128px;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-background-color: #181818;
+  --ifm-background-double-hover-color: #303030;
+  --ifm-navbar-background-color: #181818;
+  --ifm-footer-background-color: #181818;
+  --ifm-card-background-color: #303030;
 }
+
+/* Custom Editorial Overrides */
+.navbar {
+  border-bottom: 1px solid var(--ferrari-hairline-color, #303030);
+  height: 64px;
+}
+
+.navbar__item {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.65px;
+}
+
+/* Typography Classes */
+.ferrari-display-mega {
+  font-family: 'Inter', sans-serif;
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -1.6px;
+}
+
+.ferrari-display-lg {
+  font-family: 'Inter', sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.36px;
+}
+
+.ferrari-title-md {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.ferrari-body-md {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #969696;
+}
+
+@media screen and (max-width: 768px) {
+  .ferrari-display-mega {
+    font-size: 36px;
+    letter-spacing: -0.8px;
+  }
+  .ferrari-display-lg {
+    font-size: 26px;
+  }
+}
+
+/* Sharp Button Styles */
+.ferrari-button-primary {
+  background-color: #da291c !important;
+  color: #ffffff !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.0;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  border-radius: 0px !important; /* Sharp 0px corners */
+  border: none;
+  padding: 14px 32px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.ferrari-button-primary:hover,
+.ferrari-button-primary:focus {
+  background-color: #b01e0a !important;
+  text-decoration: none;
+}
+
+.ferrari-button-outline-on-dark {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.0;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  border-radius: 0px !important; /* Sharp 0px corners */
+  border: 1px solid #ffffff !important;
+  padding: 13px 31px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.ferrari-button-outline-on-dark:hover,
+.ferrari-button-outline-on-dark:focus {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  text-decoration: none;
+}
+
+/* Badge Pill (Only Rounded Element) */
+.ferrari-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: #303030;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  border-radius: 9999px;
+  padding: 4px 12px;
+  margin-bottom: 24px;
+}
+
+

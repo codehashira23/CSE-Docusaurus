@@ -4,32 +4,29 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
+    title: '🚀 Indie Hacking & SaaS',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-       Made with Docusaurus
-       <marquee behavior="move" direction="left">
-        ye sabh faltu hai get inside the vault 
-        </marquee> 
+        Build, launch, and monetize software products. Discover production-ready boilerplates, marketing secrets, and bootstrap guides.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: '💻 Computer Science Core',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Made for me by me
+        Master the engineering fundamentals. Deep dives into Operating Systems, Database Management Systems, Networks, and OOP design patterns.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: '🧠 Coding & System Design',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        I used markdown to write this site
+        Architect scalable microservices and master data structures. Hand-crafted walkthroughs to help you think like a Senior Staff Engineer.
       </>
     ),
   },
@@ -37,13 +34,19 @@ const FeatureList = [
 
 function Feature({Svg, title, description}) {
   return (
-    <div className={clsx('col col--4')}>
-      <div className="text--center">
-        <Svg className={styles.featureSvg} role="img" />
-      </div>
-      <div className="text--center padding-horiz--md">
-        <Heading as="h3">{title}</Heading>
-        <p>{description}</p>
+    <div className="col col--4 margin-bottom--lg">
+      <div className={styles.featureCard}>
+        <div className="text--left">
+          <Svg className={styles.featureSvg} role="img" />
+        </div>
+        <div style={{ width: '100%' }}>
+          <Heading as="h3" className="ferrari-title-md" style={{ marginBottom: '12px', color: '#ffffff' }}>
+            {title}
+          </Heading>
+          <p className="ferrari-body-md" style={{ margin: 0, lineHeight: '1.5' }}>
+            {description}
+          </p>
+        </div>
       </div>
     </div>
   );
@@ -62,3 +65,5 @@ export default function HomepageFeatures() {
     </section>
   );
 }
+
+

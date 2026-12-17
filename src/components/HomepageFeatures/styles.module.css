@@ -1,11 +1,38 @@
 .features {
   display: flex;
   align-items: center;
-  padding: 2rem 0;
+  padding: 96px 0; /* spacing.xxl */
   width: 100%;
+  background-color: #181818; /* colors.canvas */
+  border-top: 1px solid #303030; /* colors.hairline */
+}
+
+.featureCard {
+  padding: 32px; /* spacing.md */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* left-aligned editorial text */
+  text-align: left;
+  border-radius: 0px !important; /* sharp corners */
+  background-color: #303030; /* colors.canvas-elevated */
+  border: 1px solid #303030;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.featureCard:hover {
+  border-color: #da291c; /* Rosso Corsa accent highlight */
 }
 
 .featureSvg {
-  height: 200px;
-  width: 200px;
+  height: 80px;
+  width: 80px;
+  margin-bottom: 24px; /* spacing.sm */
+  transition: transform 0.2s ease-in-out;
 }
+
+.featureCard:hover .featureSvg {
+  transform: translateY(-4px);
+}
+
+
